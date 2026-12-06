@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-05T10:26:23.712989",
+  "generated_at_utc": "2026-12-06T10:07:26.149131",
   "tickers_requested": 118,
   "tickers_used": 118,
   "tickers_failed": [],
-  "min_date": "2024-12-05",
-  "max_date": "2026-12-05",
+  "min_date": "2024-12-06",
+  "max_date": "2026-12-06",
   "trading_days": 731
 }
